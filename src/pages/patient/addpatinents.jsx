@@ -1,8 +1,11 @@
 import React from 'react'
+import CreatePatient from '../../components/patient/createPatient'
 
 const Addpatinents = () => {
   return (
-    <div>Addpatinents</div>
+    <div>
+      <CreatePatient/>
+    </div>
   )
 }
 

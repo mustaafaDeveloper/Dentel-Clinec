@@ -56,7 +56,7 @@ const Layout = () => {
       </aside>
 
       {/* بخش محتوای اصلی */}
-      <section className='flex-1 min-w-0 min-h-screen p-4 lg:p-6'>
+      <section className='flex-1 min-w-0 min-h-screen p-4 lg:p-6 bg-Background'>
         <Outlet />
       </section>
 
