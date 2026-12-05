@@ -8,6 +8,7 @@ import PatientProfile from "./pages/patient/patientProfile";
 
 import Appoientment from "./pages/appoientment/appoientment";
 import AddAppoientmnet from "./pages/appoientment/addAppoientmnet";
+import DoctorProgram from "./pages/appoientment/doctorProgram";
 
 
 import Doctores from "./pages/doctores/doctores";
@@ -61,6 +62,7 @@ const App = () => {
 
           <Route path="/appoientment" element={<Appoientment />} />
           <Route path="/appoientment/create" element={<AddAppoientmnet />} />
+          <Route path="/appoientment/doctor" element={<DoctorProgram />} />
 
 
           <Route path="/doctores" element={<Doctores />} />

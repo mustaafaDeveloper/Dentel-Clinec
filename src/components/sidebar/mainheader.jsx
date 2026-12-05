@@ -42,7 +42,7 @@ const Mainheader = () => {
             subMenus:[
                 {name:'لیست نوبت ها',link:'/appoientment'},
                 {name:'ایجاد نوبت',link:'/appoientment/create'},
-                {name:' برنامه کاری داکتران',link:'/appoientments/schedules'}
+                {name:' برنامه کاری داکتران',link:'/appoientment/doctor'}
             ]
         },
         { 

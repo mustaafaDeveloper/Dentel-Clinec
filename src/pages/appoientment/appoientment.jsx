@@ -1,8 +1,23 @@
 import React from 'react'
+import AppoientmentHeader from '../../components/appoientment/appoientment/appoientmentHeader'
+import AppoientmentBanner from '../../components/appoientment/appoientment/appoientmentBanner'
+import AppoientmentOfToday from '../../components/appoientment/appoientment/appoientmentOfToday'
+import AppoientmentCalendar from '../../components/appoientment/appoientment/appoientmentCalendar'
+import AppoientmentList from '../../components/appoientment/appoientment/appoientmentList'
+import AppoientmentView from '../../components/appoientment/appoientment/appoientmentView'
 
 const Appoientment = () => {
   return (
-    <div>Appoientment</div>
+    <div className='min-h-screen bg-Background 2xl:container mx-auto'>
+      <AppoientmentHeader />
+      <AppoientmentBanner />
+      <AppoientmentView />
+      <div>
+        <AppoientmentOfToday />
+        <AppoientmentCalendar />
+      </div>
+      <AppoientmentList />
+    </div>
   )
 }
 
