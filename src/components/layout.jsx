@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Sidebar from './sidebar/sidebar';
 import { HiMenuAlt3 } from "react-icons/hi"; // آیکون منو برای موبایل
 import { IoClose } from "react-icons/io5";   // آیکون بستن منو
+import Header from './header';
 
 const Layout = () => {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -38,7 +39,7 @@ const Layout = () => {
       {/* بخش سایدبار */}
       <aside 
         id='sidebar'
-        className={`fixed lg:sticky top-0 right-0 z-50 h-screen w-60 shrink-0 bg-slate-900 overflow-y-auto px-3 py-5 transition-transform duration-300 ease-in-out
+        className={`fixed lg:sticky top-0 right-0 z-50 h-screen w-54 shrink-0 bg-slate-900 overflow-y-auto px-3 py-5 transition-transform duration-300 ease-in-out
           ${isSidebarOpen ? 'translate-x-0' : 'translate-x-full lg:translate-x-0'}
         `}
       >
@@ -56,7 +57,8 @@ const Layout = () => {
       </aside>
 
       {/* بخش محتوای اصلی */}
-      <section className='flex-1 min-w-0 min-h-screen p-4 lg:p-6'>
+      <section className='flex-1 justify-center min-w-0 min-h-screen bg-Background'>
+        <Header/>
         <Outlet />
       </section>
 

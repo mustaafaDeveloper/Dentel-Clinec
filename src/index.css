@@ -75,7 +75,7 @@ body,html{
   --color-Info:	#3B82F6;	/*اطلاعات، در حال انجام*/
   --color-InfoLight:	#DBEAFE;	/*پس‌زمینه اطلاعات*/
   --color-Warning:	#F59E0B	; /*هشدار، در انتظار*/
-  --color-Warning: Light	#FEF3C7	; /*پس‌زمینه هشدار*/
+  --color-WarningLight:	#FEF3C7	; /*پس‌زمینه هشدار*/
   --color-Danger:	#EF4444	; /*خطا، حذف، لغو*/
   --color-DangerLight:	#FEE2E2	; /*پس‌زمینه خطا*/
   --color-Secondary:	#64748B	; /*غیرفعال، وضعیت خنثی*/
