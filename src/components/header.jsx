@@ -9,7 +9,7 @@ const Header = () => {
     const [showMobileSearch, setShowMobileSearch] = useState(false);
 
     return (
-        <header className="relative w-full flex justify-between items-center px-3 sm:px-5 h-16 sm:h-17 bg-[#F4F7FE]">
+        <header className="relative w-full flex justify-between items-center px-3 sm:px-5 h-16 sm:h-17 bg-[#f0f5fc]">
             <div className="hidden md:flex items-center gap-2 font-Vazirmatn-SemiBold text-[12px] lg:text-[13px] shrink-0">
                 <FaCalendarAlt className="text-gray-500 text-[16px]" />
                 <AdminDate />
