@@ -1,5 +1,5 @@
 import React from 'react'
-import CreatePatient from '../../components/patient/createPatient'
+import CreatePatient from '../../components/patient/createPatient/createPatient'
 
 const Addpatinents = () => {
   return (

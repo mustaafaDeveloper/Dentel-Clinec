@@ -1,0 +1,72 @@
+export const patientsData = [
+  {
+    id: 1,
+    PrivateNumber: 'P-001',
+    CompleteName: 'احمد محمدی',
+    Gender: 'male',
+    age: '35',
+    PhoneNumber: '0701 234 567',
+    BloodType: 'A+',
+    LastVisit: '1404/08/15',
+    visitTimes: '5',
+    Debt: '0 AFN',
+    state: 'فعال',
+    isActive: true
+  },
+  {
+    id: 2,
+    PrivateNumber: 'P-002',
+    CompleteName: 'فاطمه کریمی',
+    Gender: 'female',
+    age: '28',
+    PhoneNumber: '0789 876 543',
+    BloodType: 'O+',
+    LastVisit: '1404/08/10',
+    visitTimes: '3',
+    Debt: '500 AFN',
+    state: 'فعال',
+    isActive: true
+  },
+  {
+    id: 3,
+    PrivateNumber: 'P-003',
+    CompleteName: 'محمد رحیمی',
+    Gender: 'male',
+    age: '42',
+    PhoneNumber: '0705 555 666',
+    BloodType: 'B+',
+    LastVisit: '1404/08/12',
+    visitTimes: '8',
+    Debt: '2,000 AFN',
+    state: 'فعال',
+    isActive: true
+  },
+  {
+    id: 4,
+    PrivateNumber: 'P-004',
+    CompleteName: 'سارا احمدی',
+    Gender: 'female',
+    age: '31',
+    PhoneNumber: '0799 111 222',
+    BloodType: 'AB+',
+    LastVisit: '1404/08/18',
+    visitTimes: '2',
+    Debt: '0 AFN',
+    state: 'فعال',
+    isActive: true
+  },
+  {
+    id: 5,
+    PrivateNumber: 'P-005',
+    CompleteName: 'عبدالرحمن صالح',
+    Gender: 'male',
+    age: '50',
+    PhoneNumber: '0777 333 444',
+    BloodType: 'O-',
+    LastVisit: '1404/07/25',
+    visitTimes: '6',
+    Debt: '1,500 AFN',
+    state: 'غیرفعال',
+    isActive: false
+  }
+]

@@ -9,7 +9,6 @@ import PatientProfile from "./pages/patient/patientProfile";
 import Appoientment from "./pages/appoientment/appoientment";
 import AddAppoientmnet from "./pages/appoientment/addAppoientmnet";
 
-
 import Doctores from "./pages/doctores/doctores";
 import Adddoctores from "./pages/doctores/adddoctores";
 import Detaildoctores from "./pages/doctores/detaildoctores";
@@ -17,11 +16,9 @@ import Detaildoctores from "./pages/doctores/detaildoctores";
 import DentelExamination from "./pages/dentelExamination/dentelExamination";
 import AddExamination from "./pages/dentelExamination/addExamination";
 
-
 import Treatments from "./pages/treatments/treatments";
 import AddTreatments from "./pages/treatments/addTreatments";
 import DetailTreatment from "./pages/treatments/detailTreatment";
-
 
 import Medical_Servises from "./pages/medical_Servises/medical_Servises";
 
@@ -46,8 +43,6 @@ import Reporets from "./pages/reporets/reporets";
 import User_role from "./pages/user_role/user_role";
 import Settings from "./pages/settings/settings";
 
-
-
 const App = () => {
   return (
     <BrowserRouter>
@@ -58,46 +53,39 @@ const App = () => {
           <Route path="/patients" element={<Patient />} />
           <Route path="/patients/create" element={<Addpatinents />} />
           <Route path="/patients/:id" element={<PatientProfile />} />
+          <Route path="/patientdetail/:id" element={<PatientProfile />} />
 
           <Route path="/appoientment" element={<Appoientment />} />
           <Route path="/appoientment/create" element={<AddAppoientmnet />} />
-
 
           <Route path="/doctores" element={<Doctores />} />
           <Route path="/doctores/create" element={<Adddoctores />} />
           <Route path="/doctores/:id" element={<Detaildoctores />} />
 
-
           <Route path="/examinations" element={<DentelExamination />} />
           <Route path="/examinations/create" element={<AddExamination />} />
-
 
           <Route path="/treatments" element={<Treatments />} />
           <Route path="/treatments/create" element={<AddTreatments />} />
           <Route path="/treatments/:id" element={<DetailTreatment />} />
-
 
           <Route path="/services" element={<Medical_Servises />} />
 
           <Route path="/prescriptions" element={<Prescriptions />} />
           <Route path="/prescriptions/:id" element={<DetailPrescriptions />} />
 
-
           <Route path="/billing" element={<Billing_payments />} />
           <Route path="/billing/invoice/create" element={<AddFoctor />} />
           <Route path="/billing/payments" element={<AddPayment />} />
           <Route path="/billing/:id" element={<DatailFoctor />} />
 
-
           <Route path="/laboratory" element={<Laboratory />} />
           <Route path="/laboratory/orders/create" element={<CreateOrders />} />
-
 
           <Route path="/inventory" element={<Inventory />} />
           <Route path="/inventory/product" element={<Products />} />
           <Route path="/inventory/transactions" element={<Transcriptions />} />
           <Route path="/inventory/suppliers" element={<Suppliers />} />
-
 
           <Route path="/expenses" element={<Expenses />} />
           <Route path="/reporets" element={<Reporets />} />

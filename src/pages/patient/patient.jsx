@@ -1,7 +1,7 @@
 import React from 'react'
-import PatientsTopBar from '../../components/patient/patientsTopBar'
-import PatientList from '../../components/patient/patientList'
-import ClinicOverview from '../../components/patient/clinicOverview'
+import PatientsTopBar from '../../components/patient/patientList/patientsTopBar'
+import PatientList from '../../components/patient/patientList/patientList'
+import ClinicOverview from '../../components/patient/patientList/clinicOverview'
 
 const Patient = () => {
   return (

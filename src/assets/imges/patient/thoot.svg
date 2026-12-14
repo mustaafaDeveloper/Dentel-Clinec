@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" dir="rtl">
+  <defs>
+    <!-- Soft 3D elevation shadow for teeth -->
+    <filter id="toothShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#334155" flood-opacity="0.14"/>
+    </filter>
+
+    <!-- 1. دندان ترمیم‌شده / عادی (سفید مایل به آبی ملایم و نیمه‌شفاف) -->
+    <radialGradient id="gradRestored" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#f8fafc"/>
+      <stop offset="86%" stop-color="#e2e8f5"/>
+      <stop offset="100%" stop-color="#cbd5e8"/>
+    </radialGradient>
+
+    <!-- 2. دندان سالم / آبی (Blue) -->
+    <radialGradient id="gradHealthy" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="48%" stop-color="#60a5fa"/>
+      <stop offset="86%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </radialGradient>
+
+    <!-- 3. دندان نیاز به درمان / قرمز-صورتی (Pink/Red) -->
+    <radialGradient id="gradNeedsTreatment" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fecdd3"/>
+      <stop offset="48%" stop-color="#fda4af"/>
+      <stop offset="86%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </radialGradient>
+
+    <!-- 4. دندان کشیده‌شده / سبز (Green) -->
+    <radialGradient id="gradExtracted" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="48%" stop-color="#4ade80"/>
+      <stop offset="86%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .bg {
+      fill: #f9fafb;
+    }
+    .legend-text {
+      font-family: 'Vazirmatn', 'IRANSans', 'Tahoma', 'Segoe UI', sans-serif;
+      font-size: 25px;
+      font-weight: 700;
+      fill: #334155;
+    }
+    .tooth-group {
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .tooth-group:hover {
+      filter: brightness(1.04) drop-shadow(0 5px 8px rgba(30, 41, 59, 0.22));
+    }
+
+    /* Status classes */
+    .status-restored {
+      fill: url(#gradRestored);
+      stroke: #94a3b8;
+      stroke-width: 1.8;
+    }
+    .status-healthy {
+      fill: url(#gradHealthy);
+      stroke: #2563eb;
+      stroke-width: 2;
+    }
+    .status-treatment {
+      fill: url(#gradNeedsTreatment);
+      stroke: #f43f5e;
+      stroke-width: 2;
+    }
+    .status-extracted {
+      fill: url(#gradExtracted);
+      stroke: #16a34a;
+      stroke-width: 2;
+    }
+
+    .fissure {
+      fill: none;
+      stroke: #ffffff;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.88;
+    }
+    .fissure-shadow {
+      fill: none;
+      stroke: #94a3b8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.42;
+    }
+    .cusp-gloss {
+      fill: #ffffff;
+      opacity: 0.55;
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect class="bg" width="1120" height="560"/>
+
+  <!-- Left Side Legend (راهنمای وضعیت دندان‌ها) -->
+  <g id="legend" transform="translate(80, 175)">
+    <!-- Item 1: دندان سالم (Blue) -->
+    <g class="legend-item" transform="translate(0, 0)">
+      <circle cx="235" cy="-8" r="13" fill="#2563eb"/>
+      <text class="legend-text" x="210" y="0" text-anchor="start" direction="rtl">دندان سالم</text>
+    </g>
+
+    <!-- Item 2: دندان نیاز به درمان (Red/Pink) -->
+    <g class="legend-item" transform="translate(0, 72)">
+      <circle cx="235" cy="-8" r="13" fill="#ef4444"/>
+      <text class="legend-text" x="210" y="0" text-anchor="start" direction="rtl">دندان نیاز به درمان</text>
+    </g>
+
+    <!-- Item 3: دندان ترمیم‌شده (Light Grey-Blue) -->
+    <g class="legend-item" transform="translate(0, 144)">
+      <circle cx="235" cy="-8" r="13" fill="#cbd5e1"/>
+      <text class="legend-text" x="210" y="0" text-anchor="start" direction="rtl">دندان ترمیم‌شده</text>
+    </g>
+
+    <!-- Item 4: دندان کشیده‌شده (Green) -->
+    <g class="legend-item" transform="translate(0, 216)">
+      <circle cx="235" cy="-8" r="13" fill="#16a34a"/>
+      <text class="legend-text" x="210" y="0" text-anchor="start" direction="rtl">دندان کشیده‌شده</text>
+    </g>
+  </g>
+
+  <!-- Right Side Dental Arch (قوس دندانی) -->
+  <g id="dental-chart" filter="url(#toothShadow)">
+    <!-- Upper Arch (فک بالا) -->
+    <g id="upper-arch">
+    <g id="tooth-17" class="tooth-group" data-fdi="17" data-type="molar2" data-status="restored" transform="translate(522.6, 286.5) rotate(-106.5) scale(-0.92, 0.92)">
+      <path class="status-restored" d="M -24,-9 C -25,-19 -15,-24 -2,-23 C 3,-22 6,-23 11,-23 C 19,-22 25,-16 24,-6 C 23,2 24,7 22,14 C 19,22 10,24 1,23 C -4,22 -7,24 -14,23 C -21,21 -25,14 -24,4 C -23,-2 -24,-5 -24,-9 Z"/>
+      <path class="cusp-gloss" d="M -16,-13 Q -9,-18 -4,-13 Q -9,-9 -16,-13 Z M 5,-13 Q 12,-18 17,-12 Q 11,-8 5,-13 Z"/>
+      <path class="fissure-shadow" d="M -11,0 L 11,0 M 1,-11 L 1,11" stroke-width="2.2"/>
+      <path class="fissure" d="M -12,-1 L 12,-1 M 0,-12 L 0,12 M -12,-1 L -16,-6 M 12,-1 L 16,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-16" class="tooth-group" data-fdi="16" data-type="molar1" data-status="healthy" transform="translate(518.0, 231.9) rotate(-83.0) scale(-0.92, 0.92)">
+      <path class="status-healthy" d="M -26,-10 C -27,-21 -16,-26 -3,-25 C 2,-24 5,-25 11,-25 C 21,-24 27,-18 26,-7 C 25,2 26,8 24,16 C 21,24 11,26 1,25 C -4,24 -8,26 -15,25 C -23,23 -27,15 -26,4 C -25,-2 -26,-6 -26,-10 Z"/>
+      <path class="cusp-gloss" d="M -18,-15 Q -10,-20 -4,-15 Q -10,-10 -18,-15 Z M 6,-15 Q 14,-20 19,-14 Q 13,-9 6,-15 Z"/>
+      <path class="fissure-shadow" d="M -13,-2 L 0,1 L 13,-1 M -2,-13 L 0,1 L 2,13" stroke-width="2.2"/>
+      <path class="fissure" d="M -14,-3 L 0,0 L 14,-2 M -3,-14 L 0,0 L 3,14 M -14,-3 L -18,-9 M -14,-3 L -17,6 M 14,-2 L 18,-8 M 14,-2 L 17,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-15" class="tooth-group" data-fdi="15" data-type="premolar2" data-status="treatment" transform="translate(535.8, 178.7) rotate(-60.6) scale(-0.92, 0.92)">
+      <path class="status-treatment" d="M -22,-4 C -23,-16 -12,-22 0,-22 C 12,-22 23,-16 22,-4 C 21,9 14,21 0,22 C -14,21 -21,9 -22,-4 Z"/>
+      <path class="cusp-gloss" d="M -12,-12 Q 0,-17 12,-12 Q 6,-7 -6,-7 Z"/>
+      <path class="fissure-shadow" d="M -9,1 Q 0,4 9,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -10,0 Q 0,3 10,0 M -10,0 L -14,-4 M 10,0 L 14,-4 M 0,1 L 0,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-14" class="tooth-group" data-fdi="14" data-type="premolar1" data-status="restored" transform="translate(569.0, 136.7) rotate(-43.6) scale(-0.92, 0.92)">
+      <path class="status-restored" d="M -22,-6 C -23,-17 -12,-23 0,-23 C 12,-23 23,-17 22,-6 C 21,7 14,20 0,21 C -14,20 -21,7 -22,-6 Z"/>
+      <path class="cusp-gloss" d="M -13,-13 Q 0,-18 13,-13 Q 7,-8 -7,-8 Z"/>
+      <path class="fissure-shadow" d="M -10,1 L 10,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,0 L 11,0 M -11,0 L -15,-5 M -11,0 L -14,5 M 11,0 L 15,-5 M 11,0 L 14,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-13" class="tooth-group" data-fdi="13" data-type="canine" data-status="restored" transform="translate(612.6, 104.2) rotate(-30.1) scale(-0.92, 0.92)">
+      <path class="status-restored" d="M -19,-8 C -20,-16 -9,-24 0,-25 C 9,-24 20,-16 19,-8 C 18,4 13,19 5,23 C 2,24 -2,24 -5,23 C -13,19 -18,4 -19,-8 Z"/>
+      <path class="cusp-gloss" d="M -10,-14 L 0,-21 L 10,-14 Q 0,-11 -10,-14 Z"/>
+      <path class="fissure-shadow" d="M 0,-14 L 0,10" stroke-width="2.2"/>
+      <path class="fissure" d="M 0,-16 L 0,12 M -9,-6 Q 0,-10 9,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-12" class="tooth-group" data-fdi="12" data-type="lateral" data-status="restored" transform="translate(666.0, 80.3) rotate(-18.5) scale(-0.92, 0.92)">
+      <path class="status-restored" d="M -17,-13 C -18,-20 -9,-23 0,-23 C 9,-23 18,-20 17,-13 C 16,-2 13,16 6,20 C 2,22 -2,22 -6,20 C -13,16 -16,-2 -17,-13 Z"/>
+      <path class="cusp-gloss" d="M -11,-17 Q 0,-19 11,-17 Q 7,-13 -7,-13 Z"/>
+      <path class="fissure-shadow" d="M -8,-11 Q 0,-8 8,-11" stroke-width="2.2"/>
+      <path class="fissure" d="M -9,-13 Q 0,-10 9,-13 M -5,5 Q 0,9 5,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-11" class="tooth-group" data-fdi="11" data-type="central" data-status="restored" transform="translate(734.6, 65.3) rotate(-6.5) scale(-0.92, 0.92)">
+      <path class="status-restored" d="M -20,-14 C -21,-22 -10,-25 0,-25 C 10,-25 21,-22 20,-14 C 19,-2 15,18 7,22 C 2,24 -2,24 -7,22 C -15,18 -19,-2 -20,-14 Z"/>
+      <path class="cusp-gloss" d="M -13,-19 Q 0,-21 13,-19 Q 8,-15 -8,-15 Z"/>
+      <path class="fissure-shadow" d="M -10,-13 Q 0,-10 10,-13" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,-15 Q 0,-12 11,-15 M -6,6 Q 0,10 6,6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-21" class="tooth-group" data-fdi="21" data-type="central" data-status="restored" transform="translate(815.4, 65.3) rotate(6.5) scale(0.92, 0.92)">
+      <path class="status-restored" d="M -20,-14 C -21,-22 -10,-25 0,-25 C 10,-25 21,-22 20,-14 C 19,-2 15,18 7,22 C 2,24 -2,24 -7,22 C -15,18 -19,-2 -20,-14 Z"/>
+      <path class="cusp-gloss" d="M -13,-19 Q 0,-21 13,-19 Q 8,-15 -8,-15 Z"/>
+      <path class="fissure-shadow" d="M -10,-13 Q 0,-10 10,-13" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,-15 Q 0,-12 11,-15 M -6,6 Q 0,10 6,6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-22" class="tooth-group" data-fdi="22" data-type="lateral" data-status="restored" transform="translate(884.0, 80.3) rotate(18.5) scale(0.92, 0.92)">
+      <path class="status-restored" d="M -17,-13 C -18,-20 -9,-23 0,-23 C 9,-23 18,-20 17,-13 C 16,-2 13,16 6,20 C 2,22 -2,22 -6,20 C -13,16 -16,-2 -17,-13 Z"/>
+      <path class="cusp-gloss" d="M -11,-17 Q 0,-19 11,-17 Q 7,-13 -7,-13 Z"/>
+      <path class="fissure-shadow" d="M -8,-11 Q 0,-8 8,-11" stroke-width="2.2"/>
+      <path class="fissure" d="M -9,-13 Q 0,-10 9,-13 M -5,5 Q 0,9 5,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-23" class="tooth-group" data-fdi="23" data-type="canine" data-status="healthy" transform="translate(937.4, 104.2) rotate(30.1) scale(0.92, 0.92)">
+      <path class="status-healthy" d="M -19,-8 C -20,-16 -9,-24 0,-25 C 9,-24 20,-16 19,-8 C 18,4 13,19 5,23 C 2,24 -2,24 -5,23 C -13,19 -18,4 -19,-8 Z"/>
+      <path class="cusp-gloss" d="M -10,-14 L 0,-21 L 10,-14 Q 0,-11 -10,-14 Z"/>
+      <path class="fissure-shadow" d="M 0,-14 L 0,10" stroke-width="2.2"/>
+      <path class="fissure" d="M 0,-16 L 0,12 M -9,-6 Q 0,-10 9,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-24" class="tooth-group" data-fdi="24" data-type="premolar1" data-status="healthy" transform="translate(981.0, 136.7) rotate(43.6) scale(0.92, 0.92)">
+      <path class="status-healthy" d="M -22,-6 C -23,-17 -12,-23 0,-23 C 12,-23 23,-17 22,-6 C 21,7 14,20 0,21 C -14,20 -21,7 -22,-6 Z"/>
+      <path class="cusp-gloss" d="M -13,-13 Q 0,-18 13,-13 Q 7,-8 -7,-8 Z"/>
+      <path class="fissure-shadow" d="M -10,1 L 10,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,0 L 11,0 M -11,0 L -15,-5 M -11,0 L -14,5 M 11,0 L 15,-5 M 11,0 L 14,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-25" class="tooth-group" data-fdi="25" data-type="premolar2" data-status="treatment" transform="translate(1014.2, 178.7) rotate(60.6) scale(0.92, 0.92)">
+      <path class="status-treatment" d="M -22,-4 C -23,-16 -12,-22 0,-22 C 12,-22 23,-16 22,-4 C 21,9 14,21 0,22 C -14,21 -21,9 -22,-4 Z"/>
+      <path class="cusp-gloss" d="M -12,-12 Q 0,-17 12,-12 Q 6,-7 -6,-7 Z"/>
+      <path class="fissure-shadow" d="M -9,1 Q 0,4 9,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -10,0 Q 0,3 10,0 M -10,0 L -14,-4 M 10,0 L 14,-4 M 0,1 L 0,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-26" class="tooth-group" data-fdi="26" data-type="molar1" data-status="restored" transform="translate(1032.0, 231.9) rotate(83.0) scale(0.92, 0.92)">
+      <path class="status-restored" d="M -26,-10 C -27,-21 -16,-26 -3,-25 C 2,-24 5,-25 11,-25 C 21,-24 27,-18 26,-7 C 25,2 26,8 24,16 C 21,24 11,26 1,25 C -4,24 -8,26 -15,25 C -23,23 -27,15 -26,4 C -25,-2 -26,-6 -26,-10 Z"/>
+      <path class="cusp-gloss" d="M -18,-15 Q -10,-20 -4,-15 Q -10,-10 -18,-15 Z M 6,-15 Q 14,-20 19,-14 Q 13,-9 6,-15 Z"/>
+      <path class="fissure-shadow" d="M -13,-2 L 0,1 L 13,-1 M -2,-13 L 0,1 L 2,13" stroke-width="2.2"/>
+      <path class="fissure" d="M -14,-3 L 0,0 L 14,-2 M -3,-14 L 0,0 L 3,14 M -14,-3 L -18,-9 M -14,-3 L -17,6 M 14,-2 L 18,-8 M 14,-2 L 17,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-27" class="tooth-group" data-fdi="27" data-type="molar2" data-status="restored" transform="translate(1027.4, 286.5) rotate(106.5) scale(0.92, 0.92)">
+      <path class="status-restored" d="M -24,-9 C -25,-19 -15,-24 -2,-23 C 3,-22 6,-23 11,-23 C 19,-22 25,-16 24,-6 C 23,2 24,7 22,14 C 19,22 10,24 1,23 C -4,22 -7,24 -14,23 C -21,21 -25,14 -24,4 C -23,-2 -24,-5 -24,-9 Z"/>
+      <path class="cusp-gloss" d="M -16,-13 Q -9,-18 -4,-13 Q -9,-9 -16,-13 Z M 5,-13 Q 12,-18 17,-12 Q 11,-8 5,-13 Z"/>
+      <path class="fissure-shadow" d="M -11,0 L 11,0 M 1,-11 L 1,11" stroke-width="2.2"/>
+      <path class="fissure" d="M -12,-1 L 12,-1 M 0,-12 L 0,12 M -12,-1 L -16,-6 M 12,-1 L 16,-6" stroke-width="2.4"/>
+    </g>
+    </g>
+
+    <!-- Lower Arch (فک پایین) -->
+    <g id="lower-arch">
+    <g id="tooth-47" class="tooth-group" data-fdi="47" data-type="molar2" data-status="restored" transform="translate(530.8, 344.1) rotate(-103.3) scale(0.88, 0.88)">
+      <path class="status-restored" d="M -24,-9 C -25,-19 -15,-24 -2,-23 C 3,-22 6,-23 11,-23 C 19,-22 25,-16 24,-6 C 23,2 24,7 22,14 C 19,22 10,24 1,23 C -4,22 -7,24 -14,23 C -21,21 -25,14 -24,4 C -23,-2 -24,-5 -24,-9 Z"/>
+      <path class="cusp-gloss" d="M -16,-13 Q -9,-18 -4,-13 Q -9,-9 -16,-13 Z M 5,-13 Q 12,-18 17,-12 Q 11,-8 5,-13 Z"/>
+      <path class="fissure-shadow" d="M -11,0 L 11,0 M 1,-11 L 1,11" stroke-width="2.2"/>
+      <path class="fissure" d="M -12,-1 L 12,-1 M 0,-12 L 0,12 M -12,-1 L -16,-6 M 12,-1 L 16,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-46" class="tooth-group" data-fdi="46" data-type="molar1" data-status="restored" transform="translate(554.0, 396.0) rotate(-124.3) scale(0.88, 0.88)">
+      <path class="status-restored" d="M -26,-10 C -27,-21 -16,-26 -3,-25 C 2,-24 5,-25 11,-25 C 21,-24 27,-18 26,-7 C 25,2 26,8 24,16 C 21,24 11,26 1,25 C -4,24 -8,26 -15,25 C -23,23 -27,15 -26,4 C -25,-2 -26,-6 -26,-10 Z"/>
+      <path class="cusp-gloss" d="M -18,-15 Q -10,-20 -4,-15 Q -10,-10 -18,-15 Z M 6,-15 Q 14,-20 19,-14 Q 13,-9 6,-15 Z"/>
+      <path class="fissure-shadow" d="M -13,-2 L 0,1 L 13,-1 M -2,-13 L 0,1 L 2,13" stroke-width="2.2"/>
+      <path class="fissure" d="M -14,-3 L 0,0 L 14,-2 M -3,-14 L 0,0 L 3,14 M -14,-3 L -18,-9 M -14,-3 L -17,6 M 14,-2 L 18,-8 M 14,-2 L 17,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-45" class="tooth-group" data-fdi="45" data-type="premolar2" data-status="restored" transform="translate(593.6, 438.2) rotate(-141.3) scale(0.88, 0.88)">
+      <path class="status-restored" d="M -22,-4 C -23,-16 -12,-22 0,-22 C 12,-22 23,-16 22,-4 C 21,9 14,21 0,22 C -14,21 -21,9 -22,-4 Z"/>
+      <path class="cusp-gloss" d="M -12,-12 Q 0,-17 12,-12 Q 6,-7 -6,-7 Z"/>
+      <path class="fissure-shadow" d="M -9,1 Q 0,4 9,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -10,0 Q 0,3 10,0 M -10,0 L -14,-4 M 10,0 L 14,-4 M 0,1 L 0,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-44" class="tooth-group" data-fdi="44" data-type="premolar1" data-status="restored" transform="translate(639.9, 467.2) rotate(-154.2) scale(0.88, 0.88)">
+      <path class="status-restored" d="M -22,-6 C -23,-17 -12,-23 0,-23 C 12,-23 23,-17 22,-6 C 21,7 14,20 0,21 C -14,20 -21,7 -22,-6 Z"/>
+      <path class="cusp-gloss" d="M -13,-13 Q 0,-18 13,-13 Q 7,-8 -7,-8 Z"/>
+      <path class="fissure-shadow" d="M -10,1 L 10,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,0 L 11,0 M -11,0 L -15,-5 M -11,0 L -14,5 M 11,0 L 15,-5 M 11,0 L 14,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-43" class="tooth-group" data-fdi="43" data-type="canine" data-status="restored" transform="translate(686.1, 484.7) rotate(-164.0) scale(0.88, 0.88)">
+      <path class="status-restored" d="M -19,-8 C -20,-16 -9,-24 0,-25 C 9,-24 20,-16 19,-8 C 18,4 13,19 5,23 C 2,24 -2,24 -5,23 C -13,19 -18,4 -19,-8 Z"/>
+      <path class="cusp-gloss" d="M -10,-14 L 0,-21 L 10,-14 Q 0,-11 -10,-14 Z"/>
+      <path class="fissure-shadow" d="M 0,-14 L 0,10" stroke-width="2.2"/>
+      <path class="fissure" d="M 0,-16 L 0,12 M -9,-6 Q 0,-10 9,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-42" class="tooth-group" data-fdi="42" data-type="lateral" data-status="restored" transform="translate(723.4, 493.0) rotate(-171.0) scale(0.80, 0.88)">
+      <path class="status-restored" d="M -17,-13 C -18,-20 -9,-23 0,-23 C 9,-23 18,-20 17,-13 C 16,-2 13,16 6,20 C 2,22 -2,22 -6,20 C -13,16 -16,-2 -17,-13 Z"/>
+      <path class="cusp-gloss" d="M -11,-17 Q 0,-19 11,-17 Q 7,-13 -7,-13 Z"/>
+      <path class="fissure-shadow" d="M -8,-11 Q 0,-8 8,-11" stroke-width="2.2"/>
+      <path class="fissure" d="M -9,-13 Q 0,-10 9,-13 M -5,5 Q 0,9 5,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-41" class="tooth-group" data-fdi="41" data-type="central" data-status="restored" transform="translate(755.5, 496.4) rotate(-176.6) scale(0.80, 0.88)">
+      <path class="status-restored" d="M -20,-14 C -21,-22 -10,-25 0,-25 C 10,-25 21,-22 20,-14 C 19,-2 15,18 7,22 C 2,24 -2,24 -7,22 C -15,18 -19,-2 -20,-14 Z"/>
+      <path class="cusp-gloss" d="M -13,-19 Q 0,-21 13,-19 Q 8,-15 -8,-15 Z"/>
+      <path class="fissure-shadow" d="M -10,-13 Q 0,-10 10,-13" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,-15 Q 0,-12 11,-15 M -6,6 Q 0,10 6,6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-31" class="tooth-group" data-fdi="31" data-type="central" data-status="restored" transform="translate(794.5, 496.4) rotate(176.6) scale(-0.80, 0.88)">
+      <path class="status-restored" d="M -20,-14 C -21,-22 -10,-25 0,-25 C 10,-25 21,-22 20,-14 C 19,-2 15,18 7,22 C 2,24 -2,24 -7,22 C -15,18 -19,-2 -20,-14 Z"/>
+      <path class="cusp-gloss" d="M -13,-19 Q 0,-21 13,-19 Q 8,-15 -8,-15 Z"/>
+      <path class="fissure-shadow" d="M -10,-13 Q 0,-10 10,-13" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,-15 Q 0,-12 11,-15 M -6,6 Q 0,10 6,6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-32" class="tooth-group" data-fdi="32" data-type="lateral" data-status="restored" transform="translate(826.6, 493.0) rotate(171.0) scale(-0.80, 0.88)">
+      <path class="status-restored" d="M -17,-13 C -18,-20 -9,-23 0,-23 C 9,-23 18,-20 17,-13 C 16,-2 13,16 6,20 C 2,22 -2,22 -6,20 C -13,16 -16,-2 -17,-13 Z"/>
+      <path class="cusp-gloss" d="M -11,-17 Q 0,-19 11,-17 Q 7,-13 -7,-13 Z"/>
+      <path class="fissure-shadow" d="M -8,-11 Q 0,-8 8,-11" stroke-width="2.2"/>
+      <path class="fissure" d="M -9,-13 Q 0,-10 9,-13 M -5,5 Q 0,9 5,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-33" class="tooth-group" data-fdi="33" data-type="canine" data-status="restored" transform="translate(863.9, 484.7) rotate(164.0) scale(-0.88, 0.88)">
+      <path class="status-restored" d="M -19,-8 C -20,-16 -9,-24 0,-25 C 9,-24 20,-16 19,-8 C 18,4 13,19 5,23 C 2,24 -2,24 -5,23 C -13,19 -18,4 -19,-8 Z"/>
+      <path class="cusp-gloss" d="M -10,-14 L 0,-21 L 10,-14 Q 0,-11 -10,-14 Z"/>
+      <path class="fissure-shadow" d="M 0,-14 L 0,10" stroke-width="2.2"/>
+      <path class="fissure" d="M 0,-16 L 0,12 M -9,-6 Q 0,-10 9,-6" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-34" class="tooth-group" data-fdi="34" data-type="premolar1" data-status="restored" transform="translate(910.1, 467.2) rotate(154.2) scale(-0.88, 0.88)">
+      <path class="status-restored" d="M -22,-6 C -23,-17 -12,-23 0,-23 C 12,-23 23,-17 22,-6 C 21,7 14,20 0,21 C -14,20 -21,7 -22,-6 Z"/>
+      <path class="cusp-gloss" d="M -13,-13 Q 0,-18 13,-13 Q 7,-8 -7,-8 Z"/>
+      <path class="fissure-shadow" d="M -10,1 L 10,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -11,0 L 11,0 M -11,0 L -15,-5 M -11,0 L -14,5 M 11,0 L 15,-5 M 11,0 L 14,5" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-35" class="tooth-group" data-fdi="35" data-type="premolar2" data-status="restored" transform="translate(956.4, 438.2) rotate(141.3) scale(-0.88, 0.88)">
+      <path class="status-restored" d="M -22,-4 C -23,-16 -12,-22 0,-22 C 12,-22 23,-16 22,-4 C 21,9 14,21 0,22 C -14,21 -21,9 -22,-4 Z"/>
+      <path class="cusp-gloss" d="M -12,-12 Q 0,-17 12,-12 Q 6,-7 -6,-7 Z"/>
+      <path class="fissure-shadow" d="M -9,1 Q 0,4 9,1" stroke-width="2.2"/>
+      <path class="fissure" d="M -10,0 Q 0,3 10,0 M -10,0 L -14,-4 M 10,0 L 14,-4 M 0,1 L 0,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-36" class="tooth-group" data-fdi="36" data-type="molar1" data-status="restored" transform="translate(996.0, 396.0) rotate(124.3) scale(-0.88, 0.88)">
+      <path class="status-restored" d="M -26,-10 C -27,-21 -16,-26 -3,-25 C 2,-24 5,-25 11,-25 C 21,-24 27,-18 26,-7 C 25,2 26,8 24,16 C 21,24 11,26 1,25 C -4,24 -8,26 -15,25 C -23,23 -27,15 -26,4 C -25,-2 -26,-6 -26,-10 Z"/>
+      <path class="cusp-gloss" d="M -18,-15 Q -10,-20 -4,-15 Q -10,-10 -18,-15 Z M 6,-15 Q 14,-20 19,-14 Q 13,-9 6,-15 Z"/>
+      <path class="fissure-shadow" d="M -13,-2 L 0,1 L 13,-1 M -2,-13 L 0,1 L 2,13" stroke-width="2.2"/>
+      <path class="fissure" d="M -14,-3 L 0,0 L 14,-2 M -3,-14 L 0,0 L 3,14 M -14,-3 L -18,-9 M -14,-3 L -17,6 M 14,-2 L 18,-8 M 14,-2 L 17,7" stroke-width="2.4"/>
+    </g>
+    <g id="tooth-37" class="tooth-group" data-fdi="37" data-type="molar2" data-status="restored" transform="translate(1019.2, 344.1) rotate(103.3) scale(-0.88, 0.88)">
+      <path class="status-restored" d="M -24,-9 C -25,-19 -15,-24 -2,-23 C 3,-22 6,-23 11,-23 C 19,-22 25,-16 24,-6 C 23,2 24,7 22,14 C 19,22 10,24 1,23 C -4,22 -7,24 -14,23 C -21,21 -25,14 -24,4 C -23,-2 -24,-5 -24,-9 Z"/>
+      <path class="cusp-gloss" d="M -16,-13 Q -9,-18 -4,-13 Q -9,-9 -16,-13 Z M 5,-13 Q 12,-18 17,-12 Q 11,-8 5,-13 Z"/>
+      <path class="fissure-shadow" d="M -11,0 L 11,0 M 1,-11 L 1,11" stroke-width="2.2"/>
+      <path class="fissure" d="M -12,-1 L 12,-1 M 0,-12 L 0,12 M -12,-1 L -16,-6 M 12,-1 L 16,-6" stroke-width="2.4"/>
+    </g>
+    </g>
+  </g>
+</svg>
