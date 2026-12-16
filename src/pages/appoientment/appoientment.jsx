@@ -12,7 +12,7 @@ const Appoientment = () => {
       <AppoientmentHeader />
       <AppoientmentBanner />
       <AppoientmentView />
-      <div>
+      <div className='flex flex-wrap sm:justify-between justify-center'>
         <AppoientmentOfToday />
         <AppoientmentCalendar />
       </div>
