@@ -13,7 +13,8 @@ import {
     FiX,
 } from 'react-icons/fi';
 import { FaStethoscope } from 'react-icons/fa';
-import { doctorsData } from './json/doctoresJson'
+import { doctorsData } from './json/doctoresJson';
+import { Link } from 'react-router-dom';
 
 const normalizeText = (text) => {
     if (!text) return '';
@@ -180,7 +181,6 @@ const DoctoresList = () => {
                     </div>
                 </div>
             </div>
-
             {/* جدول نمایش داکتران */}
             <div className="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
                 <div className="overflow-x-auto">
@@ -239,14 +239,14 @@ const DoctoresList = () => {
                                         <td className="py-2.5 px-2.5 text-center whitespace-nowrap">
                                             <span
                                                 className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium ${doctor.status === 'فعال'
-                                                        ? 'bg-emerald-50 text-emerald-600'
-                                                        : 'bg-amber-50 text-amber-600'
+                                                    ? 'bg-emerald-50 text-emerald-600'
+                                                    : 'bg-amber-50 text-amber-600'
                                                     }`}
                                             >
                                                 <span
                                                     className={`w-1.5 h-1.5 rounded-full ${doctor.status === 'فعال'
-                                                            ? 'bg-emerald-500'
-                                                            : 'bg-amber-500'
+                                                        ? 'bg-emerald-500'
+                                                        : 'bg-amber-500'
                                                         }`}
                                                 ></span>
                                                 {doctor.status}
@@ -254,13 +254,12 @@ const DoctoresList = () => {
                                         </td>
                                         <td className="py-2.5 px-2.5 text-center whitespace-nowrap">
                                             <div className="flex items-center justify-center gap-1">
-                                                <button
-                                                    type="button"
-                                                    title="مشاهده"
+                                                <Link
+                                                    to={`/DoctorProfile/${doctor.id}`}
                                                     className="p-1 text-blue-500 hover:bg-blue-50 rounded-lg transition-colors cursor-pointer"
                                                 >
                                                     <FiEye className="w-3.5 h-3.5" />
-                                                </button>
+                                                </Link>
                                                 <button
                                                     type="button"
                                                     title="ویرایش"
