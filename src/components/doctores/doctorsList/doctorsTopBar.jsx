@@ -7,6 +7,7 @@ import {
   FaUsers,
 } from 'react-icons/fa';
 import { FiChevronLeft } from 'react-icons/fi';
+import { Link } from 'react-router-dom';
 
 const DoctorsTopBar = ({ onAddDoctor }) => {
   return (
@@ -43,7 +44,7 @@ const DoctorsTopBar = ({ onAddDoctor }) => {
           className="inline-flex items-center gap-2 bg-Primary-Blue hover:bg-Secondary-Blue text-White font-Vazirmatn-Medium text-sm px-5 py-2.5 rounded-xl shadow-sm transition-all cursor-pointer"
         >
           <FaUserPlus className="w-4 h-4" />
-          <span>+ افزودن داکتر جدید</span>
+          <Link to='/doctores/create'>+ افزودن داکتر جدید</Link>
         </button>
       </div>
 
