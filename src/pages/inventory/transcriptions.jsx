@@ -1,8 +1,13 @@
 import React from 'react'
+import TranscriptionsTopBar from '../../components/inventory/Transcriptions/transcriptionsTopBar'
+import TranscriptionsBottomBar from '../../components/inventory/Transcriptions/transcriptionsBottomBar'
 
 const Transcriptions = () => {
   return (
-    <div>Transcriptions</div>
+    <div>
+      <TranscriptionsTopBar/>
+      <TranscriptionsBottomBar/>
+    </div>
   )
 }
 
