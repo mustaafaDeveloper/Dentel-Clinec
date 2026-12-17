@@ -1,8 +1,11 @@
 import React from 'react'
+import AddTreatment from '../../components/treatments/addtreatments.jsx/addTreatment'
 
 const AddTreatments = () => {
   return (
-    <div>AddTreatments</div>
+    <div>
+      <AddTreatment/>
+    </div>
   )
 }
 
