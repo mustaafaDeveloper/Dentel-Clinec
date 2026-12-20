@@ -1,8 +1,13 @@
 import React from 'react'
+import InventoryManegmentTopBar from '../../components/inventory/inventoryManegment/inventoryManegmentTopBar'
+import InventoryManegmentBottom from '../../components/inventory/inventoryManegment/inventoryManegmentBottom'
 
 const Inventory = () => {
   return (
-    <div>Inventory</div>
+    <div>
+      <InventoryManegmentTopBar/>
+      <InventoryManegmentBottom/>
+    </div>
   )
 }
 

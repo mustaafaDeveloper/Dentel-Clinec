@@ -51,7 +51,11 @@ const Mainheader = () => {
             subMenus:[
                 {name:'لیست داکتران',link:'/doctores'},
                 {name:'ثبت داکتر',link:'/doctores/create'},
+<<<<<<< HEAD
                 {name:' برنامه کاری داکتران',link:'/doctores/doctorProgram'}
+=======
+                {name:'برنامه کاری داکتران',link:'/doctores/doctorProgram'},
+>>>>>>> e248d60a0eee1fa21b136d40d96f846c4621ce1f
             ]
         },
         { 
