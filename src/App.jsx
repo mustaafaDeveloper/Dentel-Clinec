@@ -8,12 +8,12 @@ import PatientProfile from "./pages/patient/patientProfile";
 
 import Appoientment from "./pages/appoientment/appoientment";
 import AddAppoientmnet from "./pages/appoientment/addAppoientmnet";
-import DoctorProgram from "./pages/appoientment/doctorProgram";
 
 
 import Doctores from "./pages/doctores/doctores";
 import Adddoctores from "./pages/doctores/adddoctores";
 import Detaildoctores from "./pages/doctores/detaildoctores";
+import DoctorProgram from "./pages/doctores/doctorProgram";
 
 import DentelExamination from "./pages/dentelExamination/dentelExamination";
 import AddExamination from "./pages/dentelExamination/addExamination";
@@ -62,11 +62,11 @@ const App = () => {
 
           <Route path="/appoientment" element={<Appoientment />} />
           <Route path="/appoientment/create" element={<AddAppoientmnet />} />
-          <Route path="/appoientment/doctor" element={<DoctorProgram />} />
 
 
           <Route path="/doctores" element={<Doctores />} />
           <Route path="/doctores/create" element={<Adddoctores />} />
+          <Route path="/doctores/doctorProgram" element={<DoctorProgram />} />
           <Route path="/doctores/:id" element={<Detaildoctores />} />
 
 

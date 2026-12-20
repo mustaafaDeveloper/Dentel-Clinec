@@ -5,10 +5,12 @@ import AppoientmentOfToday from '../../components/appoientment/appoientment/appo
 import AppoientmentCalendar from '../../components/appoientment/appoientment/appoientmentCalendar'
 import AppoientmentList from '../../components/appoientment/appoientment/appoientmentList'
 import AppoientmentView from '../../components/appoientment/appoientment/appoientmentView'
+import BreadcrumbAppoientmnet from '../../components/appoientment/appoientment/breadcrumbAppoientmnet'
 
 const Appoientment = () => {
   return (
     <div className='min-h-screen bg-Background 2xl:container mx-auto'>
+      <BreadcrumbAppoientmnet />
       <AppoientmentHeader />
       <AppoientmentBanner />
       <AppoientmentView />

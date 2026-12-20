@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 
 const AppoientmentHeader = () => {
     return (
-        <div className='w-full flex flex-row justify-between'>
+        <div className='w-full flex flex-row justify-between py-4'>
             <div className='flex items-center gap-x-3'>
                 <FaCalendarAlt className='text-3xl text-Secondary-Blue' />
                 <div>
