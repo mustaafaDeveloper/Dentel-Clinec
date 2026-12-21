@@ -26,7 +26,9 @@ import DetailTreatment from "./pages/treatments/detailTreatment";
 import Medical_Servises from "./pages/medical_Servises/medical_Servises";
 
 import Prescriptions from "./pages/prescriptions/prescriptions";
+import Createprescriptions from "./pages/prescriptions/createprescriptions";
 import DetailPrescriptions from "./pages/prescriptions/detailPrescriptions";
+import PrescriptionsDetail from "./components/prescriptions/prescriptionsDetail/prescriptionsDetail";
 
 import Billing_payments from "./pages/billing_payments/billing_payments";
 import AddFoctor from "./pages/billing_payments/addFoctor";
@@ -41,11 +43,11 @@ import Products from "./pages/inventory/products";
 import Transcriptions from "./pages/inventory/transcriptions";
 import Suppliers from "./pages/inventory/suppliers";
 
+
 import Expenses from "./pages/expenses/expenses";
 import Reporets from "./pages/reporets/reporets";
 import User_role from "./pages/user_role/user_role";
 import Settings from "./pages/settings/settings";
-
 
 
 const App = () => {
@@ -80,7 +82,10 @@ const App = () => {
           <Route path="/services" element={<Medical_Servises />} />
 
           <Route path="/prescriptions" element={<Prescriptions />} />
+          <Route path="/createprescriptions" element={<Createprescriptions />} />
           <Route path="/prescriptions/:id" element={<DetailPrescriptions />} />
+          <Route path="/prescriptions/prescriptionsDetail" element={<PrescriptionsDetail />} />
+
 
 
           <Route path="/billing" element={<Billing_payments />} />

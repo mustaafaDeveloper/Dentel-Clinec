@@ -2,7 +2,9 @@ import React from 'react'
 
 const DetailPrescriptions = () => {
   return (
-    <div>DetailPrescriptions</div>
+    <div>
+      kjlkj
+    </div>
   )
 }
 
